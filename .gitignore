@@ -1,0 +1,11 @@
+# ピクチャ直下のうち、配信用フォルダだけを管理する
+/*
+!/.gitignore
+!/.nojekyll
+!/battle/
+!/caster/
+!/logo/
+!/Others/
+!/Players/
+!/select/
+!/Standby/
